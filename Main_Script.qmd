@@ -4,3 +4,5 @@ format: html
 editor: visual
 ---
 
+Goals here are to look at the frequency/env correlation for the different sites within filter sizes, comparing between sites and between filter sizes looking for both snapshot and annual mean temperature correlations.
+
